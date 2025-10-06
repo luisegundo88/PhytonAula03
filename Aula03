@@ -1,0 +1,88 @@
+# ATIVIDADE AULA 03
+# Atividade de Aquecimento:
+# - Faça um Algoritmo que verifique se uma resposta enviada pelo usuario esta correta.
+# • Seguindo o exemplo>
+# Pergunta: Qual animal faz AU-AU?
+# Se resposta Certa (Cachorro) for enviada, 
+# 	entao aparece a mensagem (Resposta Correta!) 
+# se não, 
+# 	peça para tentar de novo.
+
+# RESPOSTA
+# resposta = input("Qual animal faz Au-au?").lower()
+# respostaCerta = "cachorro"
+
+# if resposta == respostaCerta:
+#     print("Resposta Correta")
+# else:
+#     print("Tente Novamente!")
+
+###########################################################################################
+
+# numero = 0
+# while numero < 10:
+#     if numero == 6:
+#         print(f"Uiii o {numero}")
+#     else:
+#         print(f"Esta é a rodada {numero}")
+# #     numero += 1
+
+# #############################################################################################tentativas = 1
+
+# while True:
+#   if tentativas <= 3:
+#     resposta = input("Qual a senha?")
+#     if resposta == "bunito":
+#       print("Acertoouuu")
+#       break
+#     else:
+#       print(f"Errou, Faltam {3 - tentativas}")
+#       tentativas += 1
+#   else:
+#     print("Numeros de tentativas Extrapoladas! BLOCKED.")
+#     break
+
+# ################################################################
+
+# numero = 0
+# nome = input("Diga seu name:")
+# while numero < 10:
+#     menu = input(
+#         "Escolha uma opção:\n1-saudacao\n2-elogio\n3-Pergunta\n4-sair")
+#     if menu == "1":
+#         print(f"Olá, {nome}")
+#     elif menu == "2":
+#         print(f"Lindo sua Roupa, {nome}")
+#     elif menu == "3":
+#         pergunta = input("Qual seu animal favorito ?")
+#     elif menu == "4":
+#         print("Falwww")
+#         break
+#     else:
+#         print("Resposta incorreta.")
+# else:
+#     print("Programa Encerrado!")
+
+# ####################################################
+
+# Receba um intervalo de numero, e diga quais os numeros naquele intervalo sao impares.
+
+# digite o primeiro numero: 5
+# digite o ultimo numero: 10
+# Saida Esperada: Numeros Impares: 1-3-5-7-9
+
+# inicio = int(input("Numero Inicial:"))
+# fim = int(input("Numero Final:"))
+# numero = inicio
+
+# if inicio > fim:
+#   inicio, fim = fim, inicio
+
+# print(f"Entre os numeros {inicio} e {fim}, os primos são:")
+# while numero <= fim:
+#     resto = 1
+#     while resto < 2:
+#         if numero % 2 != 0:
+#             print(numero)
+#         resto += 1
+#     numero += 1
